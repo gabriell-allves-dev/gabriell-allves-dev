@@ -1,6 +1,6 @@
 # Olá! Eu sou Gabriel Alves 👋
 
-### Desenvolvedor Backend em formação
+### Desenvolvedor Backend
 
 ---
 
@@ -14,19 +14,19 @@ Meu objetivo é evoluir continuamente como desenvolvedor e, futuramente, atuar p
 
 ---
 
-## 📚 Atualmente estudando
+## 📚 Conhecimentos
 
 - 🐍 Python
 - 🧩 Estruturas de dados
 - ⚙️ Funções
 - 🏗️ Programação Orientada a Objetos
 - 🔧 Git e GitHub
+- 🗄️ SQL
+- 🐬 MySQL
 
 ---
 
 ## 🛠️ Tecnologias
-
-### Atualmente estudando
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -36,7 +36,14 @@ Meu objetivo é evoluir continuamente como desenvolvedor e, futuramente, atuar p
 
 ## 🚀 Projetos
 
-Em breve, publicarei projetos práticos desenvolvidos em Python para aplicar meus conhecimentos e acompanhar minha evolução como desenvolvedor.
+- [lista-de-tarefas](https://github.com/gabriell-allves-dev/lista-de-tarefas)
+- [Localizador-de-posicao](https://github.com/gabriell-allves-dev/Localizador-de-posicao)
+- [Calculadora](https://github.com/gabriell-allves-dev/Calculadora)
+- [Jokenpo](https://github.com/gabriell-allves-dev/Jokenpo)
+- [Jokenpo-V2](https://github.com/gabriell-allves-dev/Jokenpo-V2)
+- [jogo-da-adivinhacao](https://github.com/gabriell-allves-dev/jogo-da-adivinhacao)
+- [Tabuada](https://github.com/gabriell-allves-dev/Tabuada.git)
+- [automação-de-mensagem-wpp](https://github.com/gabriell-allves-dev/automacao-de-mensagem-wpp.git)
 
 ---
 
